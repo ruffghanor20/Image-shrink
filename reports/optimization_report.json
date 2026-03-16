@@ -1,0 +1,147 @@
+{
+  "summary": {
+    "total_images": 6,
+    "total_original_bytes": 11903254,
+    "total_original_mb": 11.35,
+    "total_compressed_bytes": 1148095,
+    "total_compressed_mb": 1.09,
+    "total_saved_bytes": 9851181,
+    "total_saved_mb": 9.39,
+    "compressed_count": 3,
+    "skipped_count": 3,
+    "error_count": 0
+  },
+  "duplicates": {
+    "groups": 0,
+    "files_in_duplicate_groups": 0,
+    "duplicate_bytes_total": 0
+  },
+  "top_heavy_files": [
+    {
+      "name": "test (1).png",
+      "path": "/workspaces/Image-shrink/input/test (1).png",
+      "folder": "/workspaces/Image-shrink/input",
+      "extension": ".png",
+      "size_bytes": 3859603,
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "sha256": "1eb956ff03ede178a7cca7ff4bc5b48794850dd8f5ff2101ad746f4655a6176b"
+    },
+    {
+      "name": "test (2).png",
+      "path": "/workspaces/Image-shrink/input/test (2).png",
+      "folder": "/workspaces/Image-shrink/input",
+      "extension": ".png",
+      "size_bytes": 3726816,
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "sha256": "8ce59bdfd1f6b62dc16e864337b30c96ab9628fdd097b6749728f2396666e46b"
+    },
+    {
+      "name": "test (3).png",
+      "path": "/workspaces/Image-shrink/input/test (3).png",
+      "folder": "/workspaces/Image-shrink/input",
+      "extension": ".png",
+      "size_bytes": 3412857,
+      "width": 1024,
+      "height": 1536,
+      "format": "PNG",
+      "sha256": "6714dfd965055c3f449860fa3bc3ecc388dc4eb1e19e5a20c5ffc597ab29fd4e"
+    },
+    {
+      "name": "image copy 2.png",
+      "path": "/workspaces/Image-shrink/input/image copy 2.png",
+      "folder": "/workspaces/Image-shrink/input",
+      "extension": ".png",
+      "size_bytes": 424699,
+      "width": 517,
+      "height": 363,
+      "format": "PNG",
+      "sha256": "d8026e8cc5b58a2a17269d26672c5c42f118ec945f4445a01262412a853944c9"
+    },
+    {
+      "name": "image copy.png",
+      "path": "/workspaces/Image-shrink/input/image copy.png",
+      "folder": "/workspaces/Image-shrink/input",
+      "extension": ".png",
+      "size_bytes": 378444,
+      "width": 625,
+      "height": 350,
+      "format": "PNG",
+      "sha256": "21723fdf47a763364ee4081732f12c3faec9ae8b4857091ecf9cefb1eb19c18e"
+    },
+    {
+      "name": "image.png",
+      "path": "/workspaces/Image-shrink/input/image.png",
+      "folder": "/workspaces/Image-shrink/input",
+      "extension": ".png",
+      "size_bytes": 100835,
+      "width": 345,
+      "height": 191,
+      "format": "PNG",
+      "sha256": "2566721711ba5dc2d28002efc7004cefa5ba51f680916c2f7f4c687ec63adbc4"
+    }
+  ],
+  "duplicate_groups": [],
+  "compression_results": [
+    {
+      "source": "/workspaces/Image-shrink/input/test (2).png",
+      "output": "/workspaces/Image-shrink/output/test (2).jpg",
+      "status": "compressed",
+      "reason": "",
+      "before_size_bytes": 3726816,
+      "after_size_bytes": 391184,
+      "saved_bytes": 3335632,
+      "original_mode": "RGB"
+    },
+    {
+      "source": "/workspaces/Image-shrink/input/image.png",
+      "output": null,
+      "status": "skipped",
+      "reason": "arquivo muito pequeno para ganho relevante",
+      "before_size_bytes": 100835,
+      "after_size_bytes": null,
+      "saved_bytes": 0
+    },
+    {
+      "source": "/workspaces/Image-shrink/input/image copy.png",
+      "output": null,
+      "status": "skipped",
+      "reason": "imagem pequena, compressão tende a ter pouco ganho",
+      "before_size_bytes": 378444,
+      "after_size_bytes": null,
+      "saved_bytes": 0
+    },
+    {
+      "source": "/workspaces/Image-shrink/input/test (1).png",
+      "output": "/workspaces/Image-shrink/output/test (1).jpg",
+      "status": "compressed",
+      "reason": "",
+      "before_size_bytes": 3859603,
+      "after_size_bytes": 402693,
+      "saved_bytes": 3456910,
+      "original_mode": "RGB"
+    },
+    {
+      "source": "/workspaces/Image-shrink/input/test (3).png",
+      "output": "/workspaces/Image-shrink/output/test (3).jpg",
+      "status": "compressed",
+      "reason": "",
+      "before_size_bytes": 3412857,
+      "after_size_bytes": 354218,
+      "saved_bytes": 3058639,
+      "original_mode": "RGB"
+    },
+    {
+      "source": "/workspaces/Image-shrink/input/image copy 2.png",
+      "output": null,
+      "status": "skipped",
+      "reason": "imagem pequena, compressão tende a ter pouco ganho",
+      "before_size_bytes": 424699,
+      "after_size_bytes": null,
+      "saved_bytes": 0
+    }
+  ]
+}
